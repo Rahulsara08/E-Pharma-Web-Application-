@@ -1,0 +1,9 @@
+{
+  "name": "MediAI Pharmacy",
+  "description": "Your Digital Healthcare & Pharmacy Companion - A modern, enterprise-grade AI-powered E-Pharma platform with prescription OCR, doctor consultations, lab tests, role-based dashboards, and clinical analytics.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
